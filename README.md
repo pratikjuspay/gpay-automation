@@ -4,7 +4,7 @@ Fully automated Google Pay payment flow on the [Hyperswitch demo store](https://
 
 ## How it works
 
-Chrome opens Google Pay as a native browser dialog that no automation tool can interact with. Safari (WebKit) does not support that API, so it falls back to opening `pay.google.com` as a regular browser tab — which Playwright can intercept and control normally.
+Chrome opens Google Pay using a native browser payment dialog (via the Payment Request API), which browser automation tools like Playwright or Cypress cannot directly interact with because it is not part of the page DOM. Safari (WebKit) does not support that API, so it falls back to opening `pay.google.com` as a regular browser tab — which Playwright can intercept and control normally.
 
 **Flow:**
 1. Opens the Hyperswitch demo store in a WebKit browser
