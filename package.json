@@ -1,0 +1,20 @@
+{
+  "name": "gpay-automation",
+  "version": "1.0.0",
+  "description": "Automated GPay testing for Hyperswitch checkout",
+  "main": "test_gpay.ts",
+  "scripts": {
+    "test": "ts-node test_gpay.ts",
+    "gpay": "ts-node test_gpay.ts"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2"
+  }
+}
